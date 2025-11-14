@@ -1,0 +1,26 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /livewire/
+Disallow: /_debugbar/
+Disallow: /storage/
+Disallow: /vendor/
+
+# Allow important resources
+Allow: /css/
+Allow: /js/
+Allow: /images/
+
+# Crawl delay
+Crawl-delay: 1
+
+# Sitemap
+Sitemap: https://techstop.pro/sitemap.xml
+
+# Google specific
+User-agent: Googlebot
+Allow: /
+
+# Bing specific  
+User-agent: Bingbot
+Allow: /

@@ -1,0 +1,53 @@
+/* stylelint-disable at-rule-no-unknown */
+@import 'tailwindcss';
+
+@source '../views';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+/* Performance optimizations */
+* {
+    box-sizing: border-box;
+}
+
+img, svg {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Reduce paint complexity */
+.scroll-animate {
+    will-change: transform, opacity;
+}
+
+.scroll-animate.animate {
+    will-change: auto;
+}
+
+/* Optimize animations */
+@media (prefers-reduced-motion: reduce) {
+    .scroll-animate,
+    .animate-fade-in-up,
+    .animate-fade-in-right,
+    .animate-scale-x {
+        animation: none !important;
+        transition: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+    }
+}
+
+
+
+/* Logo optimizations */
+.sidebar-logo {
+    max-height: 45px;
+    width: auto;
+    image-rendering: crisp-edges;
+    transform: translateZ(0);
+}
+
+
